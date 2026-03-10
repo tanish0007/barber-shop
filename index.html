@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Patna Hair Salon – Raj Nagar, Panipat</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919876543210" class="whatsapp-float" title="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <strong>✅ Appointment Booked!</strong>
+  We'll confirm via WhatsApp shortly.
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    Luxury Patna
+    <span>Hair Salon</span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#barbers">Barbers</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#location">Contact</a></li>
+  </ul>
+  <a href="#booking" class="nav-book">Book Now</a>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Panipat's Premier Grooming Studio</div>
+    <h1 class="hero-title">
+      Premium
+      <em>Grooming</em>
+      for Modern Men
+    </h1>
+    <p class="hero-sub" style="color: white;">Where Craft Meets Confidence · Raj Nagar, Panipat</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-primary">Book Appointment</a>
+      <a href="#services" class="btn-outline">View Services</a>
+    </div>
+  </div>
+  <!-- <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div> -->
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">1500+</div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">10+</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">5★</div>
+      <div class="stat-label">Rated Salon in Panipat</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-header reveal">
+    <div>
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">Our <em>Services</em></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Every service is an experience — crafted with precision, delivered with care.</p>
+    </div>
+    <a href="#booking" class="btn-primary">Book a Service</a>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-cut"></i></div>
+      <div class="service-name">Classic Haircut</div>
+      <div class="service-desc">Precision cut tailored to your face shape and style. Includes wash & styling finish.</div>
+      <div class="service-price">₹250 <span>onwards</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+      <div class="service-name">Beard Trim & Style</div>
+      <div class="service-desc">Expert shaping, trimming and grooming for the perfect beard silhouette.</div>
+      <div class="service-price">₹150 <span>onwards</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-magic"></i></div>
+      <div class="service-name">Hair Styling</div>
+      <div class="service-desc">Blowdry, texturizing, wax finish — styled exactly how you envision it.</div>
+      <div class="service-price">₹200 <span>onwards</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-spa"></i></div>
+      <div class="service-name">Hair Spa</div>
+      <div class="service-desc">Deep conditioning treatment to revive damaged hair and restore shine and moisture.</div>
+      <div class="service-price">₹600 <span>onwards</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-hands"></i></div>
+      <div class="service-name">Head Massage</div>
+      <div class="service-desc">Relaxing scalp therapy using premium oils. Reduces stress, boosts circulation.</div>
+      <div class="service-price">₹300 <span>onwards</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-palette"></i></div>
+      <div class="service-name">Hair Coloring</div>
+      <div class="service-desc">Global color, highlights, ombre and balayage with premium hair-safe dyes.</div>
+      <div class="service-price">₹800 <span>onwards</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-star"></i></div>
+      <div class="service-name">Grooming Package</div>
+      <div class="service-desc">Complete package: Haircut + Beard + Facial + Massage. The works.</div>
+      <div class="service-price">₹1200 <span>onwards</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-bolt"></i></div>
+      <div class="service-name">D-Tan & Cleanup</div>
+      <div class="service-desc">Face cleanup, de-tan treatment to restore skin glow. Skin-type specific care.</div>
+      <div class="service-price">₹400 <span>onwards</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header reveal">
+    <span class="section-label">Style Portfolio</span>
+    <h2 class="section-title">Our <em>Gallery</em></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Styles that inspire. Work that speaks for itself.</p>
+  </div>
+  <div class="gallery-filter reveal">
+    <button class="filter-btn active">All Styles</button>
+    <button class="filter-btn">Fade Cut</button>
+    <button class="filter-btn">Undercut</button>
+    <button class="filter-btn">Pompadour</button>
+    <button class="filter-btn">Crew Cut</button>
+    <button class="filter-btn">Beard</button>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600&q=80" alt="Fade Cut" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-tag">Skin Fade</span></div>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&q=80" alt="Undercut" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-tag">Undercut</span></div>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=600&q=80" alt="Pompadour" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-tag">Pompadour</span></div>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&q=80" alt="Crew Cut" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-tag">Crew Cut</span></div>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&q=80" alt="Beard Style" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-tag">Beard Styling</span></div>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?w=600&q=80" alt="Textured Cut" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-tag">Textured Cut</span></div>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8QmFyYmVyfGVufDB8fDB8fHww" alt="Modern Style" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-tag">Modern Style</span></div>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://images.unsplash.com/photo-1560066984-138daaa0adult?w=600&q=80" alt="Classic Taper" onerror="this.src='https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80'" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-tag">Classic Taper</span></div>
+    </div>
+    <div class="gallery-item reveal">
+      <img src="https://plus.unsplash.com/premium_photo-1661420297394-a8a9590e93a8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fEJhcmJlcnxlbnwwfHwwfHx8MA%3D%3D" alt="Modern Style" loading="lazy">
+      <div class="gallery-overlay"><span class="gallery-tag">Modern Style</span></div>
+    </div>
+    
+  </div>
+</section>
+
+<!-- BARBERS -->
+<section id="barbers">
+  <div class="barbers-header reveal">
+    <span class="section-label">Meet the Team</span>
+    <h2 class="section-title">Our Master <em>Barbers</em></h2>
+    <div class="divider"></div>
+    <p class="section-sub" id="little-content">A team of passionate artisans dedicated to making you look your absolute best.</p>
+  </div>
+  <div class="barbers-grid">
+    <div class="barber-card reveal">
+      <div class="barber-img-wrap">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" alt="Rahul">
+        <div class="barber-glow"></div>
+      </div>
+      <div class="barber-info">
+        <div class="barber-name">Rahul Sharma</div>
+        <div class="barber-exp">10 Years Experience</div>
+        <div class="barber-spec">Fade Specialist · Beard Sculpting · Classic Cuts</div>
+        <div class="barber-socials">
+          <a href="#" class="barber-social"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="barber-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="barber-card reveal">
+      <div class="barber-img-wrap">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&q=80" alt="Amit">
+        <div class="barber-glow"></div>
+      </div>
+      <div class="barber-info">
+        <div class="barber-name">Amit Kumar</div>
+        <div class="barber-exp">8 Years Experience</div>
+        <div class="barber-spec">Coloring Expert · Hair Spa · Pompadour Specialist</div>
+        <div class="barber-socials">
+          <a href="#" class="barber-social"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="barber-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="barber-card reveal">
+      <div class="barber-img-wrap">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&q=80" alt="Vikram">
+        <div class="barber-glow"></div>
+      </div>
+      <div class="barber-info">
+        <div class="barber-name">Vikram Singh</div>
+        <div class="barber-exp">6 Years Experience</div>
+        <div class="barber-spec">Modern Styles · Textured Cuts · Skin Fades</div>
+        <div class="barber-socials">
+          <a href="#" class="barber-social"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="barber-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="barber-card reveal">
+      <div class="barber-img-wrap">
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=500&q=80" alt="Deepak">
+        <div class="barber-glow"></div>
+      </div>
+      <div class="barber-info">
+        <div class="barber-name">Deepak Verma</div>
+        <div class="barber-exp">5 Years Experience</div>
+        <div class="barber-spec">Head Massage · Crew Cut · Undercut</div>
+        <div class="barber-socials">
+          <a href="#" class="barber-social"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="barber-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="reviews-header reveal">
+    <span class="section-label">Testimonials</span>
+    <h2 class="section-title">What Clients <em>Say</em></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="reviews-track-wrap">
+    <div class="reviews-track" id="reviewsTrack">
+      <!-- Reviews duplicated for infinite scroll -->
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Best haircut I've had in years! Rahul understood exactly what I wanted without even a photo reference. The salon ambiance is top-notch too."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Arjun&backgroundColor=b6e3f4" alt="A"></div>
+          <div>
+            <div class="review-name">Arjun Mehta</div>
+            <div class="review-date">February 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card"> 
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Finally found a place that knows how to do a proper skin fade in Panipat. Vikram is incredibly skilled — my beard styling was flawless."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Rohan&backgroundColor=d1d4f9" alt="R"></div>
+          <div>
+            <div class="review-name">Rohan Gupta</div>
+            <div class="review-date">January 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The hair spa treatment was absolutely rejuvenating. My hair has never felt this soft. The team is professional and the place is spotlessly clean."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Karan&backgroundColor=c0aede" alt="K"></div>
+          <div>
+            <div class="review-name">Karan Bhatia</div>
+            <div class="review-date">March 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"Came in for a grooming package before my wedding. Amit made me look absolutely stunning. Very reasonable prices for the quality you get."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Suresh&backgroundColor=ffd5dc" alt="S"></div>
+          <div>
+            <div class="review-name">Suresh Yadav</div>
+            <div class="review-date">December 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"I've been coming here for 3 years and the consistency is remarkable. Every single time my pompadour comes out exactly right. No other salon in Panipat comes close."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Nitin&backgroundColor=b6e3f4" alt="N"></div>
+          <div>
+            <div class="review-name">Nitin Sharma</div>
+            <div class="review-date">November 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The head massage at Luxury Patna is a whole experience. Deepak's technique is world-class. I fell asleep in the chair — that's how good it was!"</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Manish&backgroundColor=d1d4f9" alt="M"></div>
+          <div>
+            <div class="review-name">Manish Rawat</div>
+            <div class="review-date">October 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Walked in for a quick trim and left with a completely new look. Rahul suggested a textured undercut and I couldn't be happier. True professionals!"</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Prateek&backgroundColor=c0aede" alt="P"></div>
+          <div>
+            <div class="review-name">Prateek Jain</div>
+            <div class="review-date">September 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The hair coloring I got here looked absolutely natural. Amit knew exactly which shade would suit my complexion. Received compliments for weeks!"</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sahil&backgroundColor=ffd5dc" alt="S"></div>
+          <div>
+            <div class="review-name">Sahil Khan</div>
+            <div class="review-date">August 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"Great value for money. The student discount is a real blessing. Crew cut was sharp and the beard lineup was clean. My go-to spot in Raj Nagar."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ankit&backgroundColor=b6e3f4" alt="A"></div>
+          <div>
+            <div class="review-name">Ankit Dubey</div>
+            <div class="review-date">July 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Booked online, zero wait time, and the service was exceptional. Vikram's skin fade is the cleanest I've ever seen. This salon sets a new standard for Panipat."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Varun&backgroundColor=d1d4f9" alt="V"></div>
+          <div>
+            <div class="review-name">Varun Tyagi</div>
+            <div class="review-date">June 2024</div>
+          </div>
+        </div>
+      </div>
+      <!-- duplicate set for seamless loop -->
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Best haircut I've had in years! Rahul understood exactly what I wanted without even a photo reference. The salon ambiance is top-notch too."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Arjun&backgroundColor=b6e3f4" alt="A"></div>
+          <div>
+            <div class="review-name">Arjun Mehta</div>
+            <div class="review-date">February 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Finally found a place that knows how to do a proper skin fade in Panipat. Vikram is incredibly skilled — my beard styling was flawless."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Rohan&backgroundColor=d1d4f9" alt="R"></div>
+          <div>
+            <div class="review-name">Rohan Gupta</div>
+            <div class="review-date">January 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The hair spa treatment was absolutely rejuvenating. My hair has never felt this soft. The team is professional and the place is spotlessly clean."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Karan&backgroundColor=c0aede" alt="K"></div>
+          <div>
+            <div class="review-name">Karan Bhatia</div>
+            <div class="review-date">March 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"Came in for a grooming package before my wedding. Amit made me look absolutely stunning. Very reasonable prices for the quality you get."</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Suresh&backgroundColor=ffd5dc" alt="S"></div>
+          <div>
+            <div class="review-name">Suresh Yadav</div>
+            <div class="review-date">December 2024</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="booking-inner">
+    <span class="section-label reveal">Reserve Your Spot</span>
+    <h2 class="section-title reveal">Book an <em>Appointment</em></h2>
+    <div class="divider reveal"></div>
+    <p class="section-sub reveal">Choose your service, pick your barber and we'll take care of the rest. Same-day slots available.</p>
+    <div class="booking-form reveal">
+      <div class="form-group">
+        <label>Select Service</label>
+        <select id="sel-service">
+          <option value="">Choose a service...</option>
+          <option>Classic Haircut - ₹250</option>
+          <option>Beard Trim & Styling - ₹150</option>
+          <option>Hair Styling - ₹200</option>
+          <option>Hair Spa - ₹600</option>
+          <option>Head Massage - ₹300</option>
+          <option>Hair Coloring - ₹800</option>
+          <option>Full Grooming Package -₹1200</option>
+          <option>D-Tan & Cleanup - ₹400</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Select Barber</label>
+        <select id="sel-barber">
+          <option value="">Any barber</option>
+          <option>Rahul Sharma - Fade Specialist</option>
+          <option>Amit Kumar - Coloring Expert</option>
+          <option>Vikram Singh - Modern Styles</option>
+          <option>Deepak Verma - Head Massage</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Select Date</label>
+        <input type="date" id="sel-date">
+      </div>
+      <div class="form-group">
+        <label>Select Time</label>
+        <select id="sel-time">
+          <option value="">Choose a time...</option>
+          <option>9:00 AM</option>
+          <option>10:00 AM</option>
+          <option>11:00 AM</option>
+          <option>12:00 PM</option>
+          <option>1:00 PM</option>
+          <option>2:00 PM</option>
+          <option>3:00 PM</option>
+          <option>4:00 PM</option>
+          <option>5:00 PM</option>
+          <option>6:00 PM</option>
+          <option>7:00 PM</option>
+          <option>8:00 PM</option>
+          <option>9:00 PM</option>
+        </select>
+      </div>
+      <div class="form-group full">
+        <label>Your Name</label>
+        <input type="text" id="sel-name" placeholder="Enter your full name">
+      </div>
+      <div class="form-group full">
+        <label>Phone Number</label>
+        <input type="tel" id="sel-phone" placeholder="+91 00000 00000">
+      </div>
+      <button class="btn-book" id="bookBtn">Confirm Appointment →</button>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="pricing-header reveal">
+    <span class="section-label">Transparent Pricing</span>
+    <h2 class="section-title">Simple <em>Pricing</em></h2>
+    <div class="divider"></div>
+    <p class="section-sub" style="margin:0 auto">No surprises. Just quality at fair prices.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <div class="pricing-icon"><i class="fas fa-cut"></i></div>
+      <div class="pricing-service">Classic Haircut</div>
+      <div class="pricing-includes">Precision cut, wash & finish styling included</div>
+      <div class="pricing-price"><sup>₹</sup>250 <span>onwards</span></div>
+      <div class="pricing-duration">30-45 mins</div>
+    </div>
+    <div class="pricing-card featured reveal">
+      <div class="pricing-icon"><i class="fas fa-star"></i></div>
+      <div class="pricing-service">Haircut + Beard</div>
+      <div class="pricing-includes">Complete look — precision cut plus expert beard trim and shape</div>
+      <div class="pricing-price"><sup>₹</sup>400 <span>onwards</span></div>
+      <div class="pricing-duration">50-60 mins</div>
+    </div>
+    <div class="pricing-card reveal">
+      <div class="pricing-icon"><i class="fas fa-user-tie"></i></div>
+      <div class="pricing-service">Beard Trim</div>
+      <div class="pricing-includes">Shape, trim, and hot towel finish for your beard</div>
+      <div class="pricing-price"><sup>₹</sup>150 <span>onwards</span></div>
+      <div class="pricing-duration">20-30 mins</div>
+    </div>
+    <div class="pricing-card reveal">
+      <div class="pricing-icon"><i class="fas fa-spa"></i></div>
+      <div class="pricing-service">Hair Spa</div>
+      <div class="pricing-includes">Deep conditioning, protein treatment and scalp care</div>
+      <div class="pricing-price"><sup>₹</sup>600 <span>onwards</span></div>
+      <div class="pricing-duration">45-60 mins</div>
+    </div>
+    <div class="pricing-card reveal">
+      <div class="pricing-icon"><i class="fas fa-palette"></i></div>
+      <div class="pricing-service">Hair Coloring</div>
+      <div class="pricing-includes">Global color, highlights, balayage — consultation included</div>
+      <div class="pricing-price"><sup>₹</sup>800 <span>onwards</span></div>
+      <div class="pricing-duration">60-90 mins</div>
+    </div>
+    <div class="pricing-card reveal">
+      <div class="pricing-icon"><i class="fas fa-crown"></i></div>
+      <div class="pricing-service">Full Package</div>
+      <div class="pricing-includes">Haircut + Beard + Facial + Head Massage — the complete experience</div>
+      <div class="pricing-price"><sup>₹</sup>1200 <span>onwards</span></div>
+      <div class="pricing-duration">90-120 mins</div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section id="offers">
+  <div class="reveal">
+    <span class="section-label">Special Deals</span>
+    <h2 class="section-title">Offers & <em>Membership</em></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="offers-grid">
+    <div class="offer-card reveal">
+      <div class="offer-percent">20%</div>
+      <div class="offer-title">First Visit Offer</div>
+      <div class="offer-desc">Get 20% off on your first haircut or grooming service. No code needed — just mention it at the counter.</div>
+      <div class="offer-tag">New Clients Only</div>
+    </div>
+    <div class="offer-card reveal">
+      <div class="offer-percent"><i class="fas fa-infinity"></i> Haircuts</div>
+      <div class="offer-title">Monthly Membership</div>
+      <div class="offer-desc">Unlimited haircuts for ₹999/month. Plus 15% off on all add-on services. Perfect for regular grooming routines.</div>
+      <div class="offer-tag">₹999 / Month</div>
+    </div>
+    <div class="offer-card reveal">
+      <div class="offer-percent">15%</div>
+      <div class="offer-title">Student Discount</div>
+      <div class="offer-desc">Valid student ID gets you 15% off any service, any day. Because looking good shouldn't be expensive in college.</div>
+      <div class="offer-tag">Valid ID Required</div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="reveal">
+    <span class="section-label">Find Us</span>
+    <h2 class="section-title">Location & <em>Contact</em></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="location-grid">
+    <div class="location-info">
+      <div class="loc-item reveal">
+        <div class="loc-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div>
+          <div class="loc-label">Address</div>
+          <div class="loc-value">Luxury Patna Hair Salon<br>Raj Nagar, Panipat<br>Haryana – 132103</div>
+        </div>
+      </div>
+      <div class="loc-item reveal">
+        <div class="loc-icon"><i class="fas fa-phone"></i></div>
+        <div>
+          <div class="loc-label">Phone & WhatsApp</div>
+          <div class="loc-value">+91 98765 43210<br>+91 87654 32109</div>
+        </div>
+      </div>
+      <div class="loc-item reveal">
+        <div class="loc-icon"><i class="fas fa-clock"></i></div>
+        <div>
+          <div class="loc-label">Opening Hours</div>
+          <div class="hours-grid">
+            <div class="hour-row"><span>Monday</span><span class="hour-time">9AM - 10PM</span></div>
+            <div class="hour-row"><span>Tuesday</span><span class="hour-time">Not Open</span></div>
+            <div class="hour-row"><span>Wednesday</span><span class="hour-time">9AM - 10PM</span></div>
+            <div class="hour-row"><span>Thursday</span><span class="hour-time">9AM - 10PM</span></div>
+            <div class="hour-row"><span>Friday</span><span class="hour-time">9AM - 10PM</span></div>
+            <div class="hour-row"><span>Saturday</span><span class="hour-time">9AM - 10PM</span></div>
+            <div class="hour-row"><span>Sunday</span><span class="hour-time">10AM - 8PM</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="loc-item reveal">
+        <div class="loc-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <div class="loc-label">Email</div>
+          <div class="loc-value">info@luxurypatnahairsalon.com</div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13993.5!2d76.97!3d29.39!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390dd4b5000001%3A0x1!2sRaj+Nagar%2C+Panipat%2C+Haryana!5e0!3m2!1sen!2sin!4v1650000000000!5m2!1sen!2sin"
+          allowfullscreen="" loading="lazy">
+        </iframe>
+        <div class="map-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">Luxury Patna<br>Hair Salon</div>
+      <p class="footer-tagline">Panipat's most trusted grooming destination. Where every visit leaves you looking and feeling your best.</p>
+      <div class="footer-socials">
+        <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="footer-social"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="footer-social"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Haircut</a></li>
+        <li><a href="#">Beard Trim</a></li>
+        <li><a href="#">Hair Spa</a></li>
+        <li><a href="#">Hair Coloring</a></li>
+        <li><a href="#">Head Massage</a></li>
+        <li><a href="#">Grooming Package</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#barbers">Our Barbers</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#booking">Book Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+        <li><a href="mailto:info@luxurypatna.com">info@luxurypatna.com</a></li>
+        <li><a href="#">Raj Nagar, Panipat</a></li>
+        <li><a href="#">Haryana – 132103</a></li>
+        <li><a href="#">9 AM – 10 PM Daily</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 Luxury Patna Hair Salon. All rights reserved.</span>
+    <span class="footer-made">Crafted with <span>♥</span> in Panipat</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
